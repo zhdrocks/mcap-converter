@@ -1,0 +1,4 @@
+mcap
+json_tricks
+opencv-python
+numpy

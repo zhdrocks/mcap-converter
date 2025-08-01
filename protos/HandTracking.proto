@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+package proto;
+
+message HandTrackingFrame {
+    int32 frame_idx = 1;
+    repeated string handedness = 2;
+    repeated LandmarkArray landmarks = 3;
+    repeated int32 confidence = 4;
+    repeated BodyKeyPointsArray body_key_points = 5;
+
+}
+
+message LandmarkArray {
+    repeated Landmark landmarks = 1;
+}
+
+message Landmark {
+    float x = 1;
+    float y = 2;
+}
+;
+message BodyKeyPointsArray {
+    repeated BodyKeyPoints body_key_points = 1;
+}
+
+message BodyKeyPoints {
+    int32 x = 1;
+    int32 y = 2;
+    int32 z = 3;
+}

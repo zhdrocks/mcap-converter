@@ -1,0 +1,44 @@
+{
+    "session_id": "session_20250702_142918_038717",
+    "start_timestamp_utc": "2025-07-02T21:29:18Z",
+    "end_timestamp_utc": "2025-07-02T21:29:19Z",
+    "task_info": {
+        "description": "Any",
+        "scene": "Motor Manufacturing"
+    },
+    "camera_settings": {
+        "resolution": "1920x1080",
+        "exposure_duration": "1/400",
+        "iso": 80,
+        "fps_nominal": 30,
+        "intrinsic_matrix": [
+            813.72,
+            0.0,
+            952.34,
+            0.0,
+            813.72,
+            530.74,
+            0.0,
+            0.0,
+            1.0
+        ]
+    },
+    "device_info": {
+        "model": "iPhone 12 Pro",
+        "os_version": "18.5",
+        "app_version": "1.3.1"
+    },
+    "is_ultra_wide": true,
+    "imu": {
+        "units": {
+            "acc": "m/s^2",
+            "mag": "microteslas",
+            "gyro": "rad/s"
+        },
+        "sampling_rate": {
+            "acc": 96.8,
+            "mag": 94.7,
+            "gyro": 96.1
+        }
+    }
+}

@@ -1,0 +1,31 @@
+{
+  "task_info" : {
+    "description" : "Test",
+    "scene" : "Lab"
+  },
+  "session_id" : "session_20250708_120545_246165",
+  "end_time_utc_iso8601" : "2025-07-08T19:05:54Z",
+  "device_info" : {
+    "idfv" : "A99A1201-19C5-4DF4-AB8F-CB6428E3B9ED",
+    "model" : "iPhone 12 Pro",
+    "os_version" : "18.5",
+    "app_version" : "1.3.2",
+    "name" : "iPhone",
+    "platform" : "iOS"
+  },
+  "start_time_utc_iso8601" : "2025-07-08T19:05:45Z",
+  "camera_settings" : {
+    "sensor_orientation_degrees" : 0,
+    "is_ultra_wide" : false,
+    "lens_type" : "",
+    "intrinsics" : {
+      "type" : "Tracked by ARKit"
+    },
+    "iso" : 200,
+    "fps" : 30,
+    "facing" : "",
+    "resolution" : "1920x1440",
+    "exposure_duration" : "1/420",
+    "type" : "wide"
+  }
+}
